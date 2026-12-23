@@ -2,7 +2,7 @@
 
 학생이 물으면 학교 규정을 찾아 출처와 함께 답합니다. 본인 학적을 조회하고 수강철회도 접수합니다.
 
-SKALA Spring AI 종합 실습 · 2인 팀 · 2026.08 · [포트폴리오에서 보기](https://hwangjaewon.vercel.app/work/helpdesk/)
+SKALA Spring AI 종합 실습 · 2인 팀 · 2026.08
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
@@ -11,9 +11,11 @@ SKALA Spring AI 종합 실습 · 2인 팀 · 2026.08 · [포트폴리오에서 �
 
 ## 역할
 
-| 황재원 | 팀원 |
+| 박성우 | 황재원 |
 |---|---|
-| 문서 정리, 규정 검색, 답변, 대화 기억, 모델 장애 대비 | 인증, 업무 API와 도구, 감사 기록, 평가 문항 |
+| 인증과 권한, 업무 API, 학적 조회와 철회 접수 도구, 감사 기록, 평가 문항 | 문서 정리, 규정 검색, 답변, 대화 기억, 토큰 계측, 모델 장애 대비 |
+
+서로의 PR을 리뷰했습니다. 자세한 분담은 [분업 역할표](docs/분업-역할표.md)에 있습니다.
 
 ## 고친 문제
 
